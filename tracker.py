@@ -178,8 +178,10 @@ def write_readme(rows):
 def main(fetcher=fetch):
     names = dict(pd.read_csv(TICKERS).values)
     old = pd.read_csv(PRICES, index_col=0, dtype={0: str}) if PRICES.exists() else pd.DataFrame()
-    # First run backfills a year so the chart has history; after that, a short window is enough
-    period = "1y" if old.empty else "10d"
+    # Backfill 2 years until there's enough history for 1Y stats; after that, a short window is enough
+    dates = pd.to_datetime(old.index) if not old.empty else None
+    has_year = dates is not None and (dates.max() - dates.min()).days >= 400
+    period = "10d" if has_year else "2y"
     new = fetcher(list(names), period)
     if new.empty:
         print("ERROR: no data fetched for any ticker")
