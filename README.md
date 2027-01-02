@@ -2,7 +2,7 @@
 
 An automated daily tracker for a small basket of assets I follow: Malaysian equities, the ringgit, US equities, gold and Bitcoin. A GitHub Actions job runs every morning, pulls the latest daily closes, stores them in [`data/prices.csv`](data/prices.csv), and regenerates the chart and stats below.
 
-_Last updated: 2027-01-01 02:46 UTC_
+_Last updated: 2027-01-02 02:42 UTC_
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/performance-dark.png">
@@ -14,8 +14,8 @@ _Last updated: 2027-01-01 02:46 UTC_
 | FBM KLCI | 1,601.16 | 2026-12-31 | +1.15% | -0.45% | -4.70% | 11.3% | -14.77% |
 | USD/MYR | 4.17 | 2026-12-31 | +0.27% | +1.13% | +3.07% | 4.9% | -5.11% |
 | S&P 500 (SPY) | 723.41 | 2026-12-31 | -0.85% | -2.12% | +6.91% | 20.4% | -11.91% |
-| Gold | 3,588.90 | 2026-12-31 | +1.56% | -1.07% | -17.33% | 21.0% | -33.90% |
-| Bitcoin | 49,198.44 | 2027-01-01 | -3.39% | -16.43% | -44.55% | 92.7% | -55.62% |
+| Gold | 3,596.70 | 2026-12-31 | +1.79% | -0.85% | -17.15% | 21.1% | -33.90% |
+| Bitcoin | 47,225.52 | 2027-01-02 | -4.01% | -10.49% | -47.49% | 84.9% | -55.62% |
 
 ## How the numbers are calculated
 
